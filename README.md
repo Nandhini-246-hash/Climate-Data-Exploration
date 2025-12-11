@@ -9,9 +9,9 @@ Data Cleaning: Handle missing values, duplicates, and inconsistencies.
 
 Trend Analysis: Examine global temperature and emission trends over time.
 
-Visualizations: Use line charts, bar charts, scatter plots, and histograms to illustrate patterns.
+Visualizations: Use line charts, bar charts, scatter plots, and histograms to illustrate patterns
 
-Insights: Identify key factors contributing to climate change and generate actionable observations.
+Insights: Identify key factors contributing to climate change and generate actionable observations
 
 🛠 Tools & Technologies
 
